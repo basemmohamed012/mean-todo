@@ -1,0 +1,16 @@
+<!-- frontend/src/app/app.component.html -->
+
+<div class="app-container">
+  <header class="app-header">
+    <h1>My To-Do List</h1>
+  </header>
+
+  <main>
+    <ul class="todo-list">
+      <li class="todo-item" *ngFor="let todo of todos">
+        {{ todo.title }}
+      </li>
+    </ul>
+    <p class="empty" *ngIf="todos?.length === 0">No todos yet — add one to get started.</p>
+  </main>
+</div>
